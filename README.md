@@ -82,8 +82,10 @@ T096-PS-027/
 │   ├── settlement_events.csv            # 151 days of post-disbursal event feed
 │   ├── holidays.csv                      # Bank holidays calendar
 │   └── commands.txt                      # 28 lifecycle and event commands
-├── docs/                                 # Documentation & Evaluation Deliverables
+├── ├── docs/                                 # Documentation & Evaluation Deliverables
+│   ├── Design_Document.pdf               # Final Design Document (PDF with Diagrams & BR-01..BR-14)
 │   ├── DESIGN_DOCUMENT.md                # Week 1 Design Doc (Glossary, Diagrams, BR-01..BR-14)
+│   ├── DESIGN_DOCUMENT.html              # Printable HTML Design Document
 │   └── DECISION_LOG.md                   # 15 Architecture & Numerical Decisions
 ├── src/                                  # Clean Modular Architecture
 │   ├── __init__.py
